@@ -3,9 +3,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { Input, Select, Textarea } from "@/components/ui/Field";
-import { IconPhone } from "@/components/ui/icons";
 import { serviceOptions, propertyOptions } from "@/config/nav";
-import { site } from "@/config/site";
 import { submitEnquiry, type EnquiryPayload } from "@/lib/form-provider";
 import { cn } from "@/lib/utils";
 
@@ -129,15 +127,7 @@ export function EnquiryForm({
             tone === "dark" ? "text-white/70" : "text-slate",
           )}
         >
-          We&rsquo;ll be in touch shortly to arrange your free survey. For anything urgent, call us
-          on{" "}
-          <a
-            href={site.phone.href}
-            className={cn("font-medium underline-offset-4 hover:underline", tone === "dark" ? "text-white" : "text-plum")}
-          >
-            {site.phone.display}
-          </a>
-          .
+          We&rsquo;ll be in touch shortly to arrange your free survey.
         </p>
       </div>
     );
@@ -256,21 +246,6 @@ export function EnquiryForm({
         >
           {status === "sending" ? "Sending…" : "Request my free quote"}
         </Button>
-        <p
-          className={cn(
-            hero ? "text-center text-[0.78rem]" : "text-[0.85rem]",
-            tone === "dark" ? "text-white/60" : "text-slate",
-          )}
-        >
-          Or call{" "}
-          <a
-            href={site.phone.href}
-            className={cn("inline-flex items-center gap-1 font-medium", tone === "dark" ? "text-white" : "text-plum")}
-          >
-            <IconPhone className={hero ? "h-3.5 w-3.5" : "h-4 w-4"} />
-            {site.phone.display}
-          </a>
-        </p>
       </div>
 
       <p

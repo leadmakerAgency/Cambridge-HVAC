@@ -8,7 +8,6 @@ import { Accordion } from "@/components/ui/Accordion";
 import { ButtonLink, ArrowRight } from "@/components/ui/Button";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { IconCheck } from "@/components/service/IconCheck";
-import { site } from "@/config/site";
 import { cn } from "@/lib/utils";
 import { acTypeNav, type AcTypeContent } from "@/content/actypes";
 
@@ -52,9 +51,6 @@ export function AcTypeTemplate({ content }: { content: AcTypeContent }) {
         <div className="flex flex-wrap gap-3">
           <ButtonLink href="/get-a-quote" size="lg">
             Get a free quote
-          </ButtonLink>
-          <ButtonLink href={site.phone.href} variant="outlineLight" size="lg">
-            {site.phone.display}
           </ButtonLink>
         </div>
       </PageHero>

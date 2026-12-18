@@ -39,9 +39,6 @@ export function ServiceTemplate({ content }: { content: ServiceContent }) {
           <ButtonLink href="/get-a-quote" size="lg">
             Get a free quote
           </ButtonLink>
-          <ButtonLink href={site.phone.href} variant="outlineLight" size="lg">
-            {site.phone.display}
-          </ButtonLink>
         </div>
       </PageHero>
 

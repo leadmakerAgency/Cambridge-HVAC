@@ -31,7 +31,7 @@ Most navigation links resolve to the branded 404 until Parts 3 to 5 build those 
 
 | Path | What lives there |
 | --- | --- |
-| `src/config/site.ts` | **Every business detail.** Phone, email, hours, credentials. Nothing is hard-coded elsewhere. |
+| `src/config/site.ts` | **Every business detail.** Hours, credentials, service area. Nothing is hard-coded elsewhere. |
 | `src/config/nav.ts` | Header, footer and form option lists |
 | `src/content/blog/` | Blog posts as Markdown (edited via Sveltia CMS) |
 | `src/lib/blog.ts` | Reads and filters published posts |

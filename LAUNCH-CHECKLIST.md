@@ -8,7 +8,7 @@ Governing spec: https://claude.ai/code/artifact/16382145-7de8-4cab-b50b-a372f191
 
 ## Client to supply
 
-- [ ] Real phone number, confirmed working (update `phone.display` and `phone.href`)
+- [x] Phone number: none is published. It was removed from the whole site in December 2026; adding one back means restoring `phone` in `site.ts` and the components that showed it
 - [ ] Enquiry email inbox, monitored (update `email`)
 - [ ] Opening hours as actually operated (update `openingHours`)
 - [ ] F-Gas registration number and certifying body (update `credentials`)

@@ -7,7 +7,6 @@ import { ChevronDown } from "lucide-react";
 import { Logo } from "@/components/brand/Logo";
 import { ButtonLink } from "@/components/ui/Button";
 import { mainNav, hasChildren, type NavItem } from "@/config/nav";
-import { site } from "@/config/site";
 import { cn } from "@/lib/utils";
 
 /**
@@ -199,14 +198,6 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <a
-            href={site.phone.href}
-            className="hidden items-center gap-2 text-[0.925rem] font-medium text-white/85 transition-colors hover:text-white xl:flex"
-          >
-            <PhoneIcon className="h-4 w-4" />
-            {site.phone.display}
-          </a>
-
           <span className="hidden sm:block">
             <ButtonLink href="/get-a-quote" size="sm">
               Get a quote
@@ -291,26 +282,9 @@ export function Header() {
             <ButtonLink href="/get-a-quote" size="lg">
               Get a quote
             </ButtonLink>
-            <ButtonLink href={site.phone.href} variant="outlineLight" size="lg">
-              <PhoneIcon className="h-4 w-4" />
-              {site.phone.display}
-            </ButtonLink>
           </div>
         </nav>
       </div>
     </header>
-  );
-}
-
-export function PhoneIcon({ className }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true" className={className}>
-      <path
-        d="M6.2 3H4a1 1 0 0 0-1 1.1C3.4 10.6 9.4 16.6 15.9 17a1 1 0 0 0 1.1-1v-2.2a1 1 0 0 0-.8-1l-2.3-.5a1 1 0 0 0-1 .4l-.6.8a10.6 10.6 0 0 1-4.3-4.3l.8-.6a1 1 0 0 0 .4-1l-.5-2.3a1 1 0 0 0-1-.8Z"
-        stroke="currentColor"
-        strokeWidth="1.5"
-        strokeLinejoin="round"
-      />
-    </svg>
   );
 }

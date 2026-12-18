@@ -1,7 +1,6 @@
 import { ButtonLink, ArrowRight } from "@/components/ui/Button";
 import { Section } from "@/components/layout/Section";
 import { servicesLinks } from "@/config/nav";
-import { site } from "@/config/site";
 import Link from "next/link";
 
 export const metadata = { title: "Page not found" };
@@ -15,10 +14,10 @@ export default function NotFound() {
 
       <p className="measure mt-6 text-lg text-white/70">
         The link may be out of date, or the address slightly off. Everything we do is one of the
-        links below, or call us on{" "}
-        <a href={site.phone.href} className="text-white underline underline-offset-4">
-          {site.phone.display}
-        </a>{" "}
+        links below, or{" "}
+        <Link href="/contact" className="text-white underline underline-offset-4">
+          send us a message
+        </Link>{" "}
         and we&rsquo;ll point you the right way.
       </p>
 

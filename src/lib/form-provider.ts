@@ -31,7 +31,7 @@ export type EnquiryResult =
 type Provider = (payload: EnquiryPayload) => Promise<EnquiryResult>;
 
 const GENERIC_ERROR =
-  "We could not send that just now. Please try again, or call us instead.";
+  "We could not send that just now. Please try again in a moment.";
 
 /**
  * Formspree. Endpoint is fixed per-form on their end; nothing to configure

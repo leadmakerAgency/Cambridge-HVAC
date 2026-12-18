@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { LegalArticle } from "@/components/legal/LegalArticle";
@@ -81,8 +82,8 @@ export default function Page() {
 
         <h2>Contact</h2>
         <p>
-          Questions about these terms can be sent by calling{" "}
-          <a href={site.phone.href}>{site.phone.display}</a>.
+          Questions about these terms can be sent through our{" "}
+          <Link href="/contact">contact page</Link>.
         </p>
       </LegalArticle>
     </>

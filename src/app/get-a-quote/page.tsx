@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/layout/Section";
 import { EnquiryForm } from "@/components/EnquiryForm";
-import { IconShield, IconClipboard, IconInstall, IconPhone } from "@/components/ui/icons";
+import { IconShield, IconClipboard, IconInstall } from "@/components/ui/icons";
 import { site } from "@/config/site";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -72,15 +72,7 @@ export default async function Page({
             </div>
 
             <div className="rounded-card border border-rule bg-white p-6">
-              <p className="text-[0.95rem] text-slate">
-                Prefer to talk it through? Call us on{" "}
-                <a href={site.phone.href} className="inline-flex items-center gap-1.5 font-semibold text-plum">
-                  <IconPhone className="h-4 w-4" />
-                  {site.phone.display}
-                </a>
-                .
-              </p>
-              <p className="mt-3 text-[0.85rem] text-slate/80">
+              <p className="text-[0.85rem] text-slate/80">
                 F‑Gas certified &middot; {site.credentials.insurance}.
               </p>
             </div>

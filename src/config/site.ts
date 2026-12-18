@@ -3,7 +3,7 @@
  * THE ONLY FILE THAT HOLDS BUSINESS DETAILS.  PDR §14.
  * ============================================================================
  *
- * No phone number, opening hour or credential is hard-coded anywhere else
+ * No opening hour or credential is hard-coded anywhere else
  * in this project. Going live is a matter of replacing the values below
  * and working through LAUNCH-CHECKLIST.md.
  */
@@ -16,11 +16,6 @@ export const site = {
   url: "https://cambridge-hvac.co.uk",
 
   tagline: "Air conditioning and heating for Cambridge homes",
-
-  phone: {
-    display: "+44 7397 601087",
-    href: "tel:+447397601087",
-  },
 
   /**
    * LAUNCH: hours as actually operated.

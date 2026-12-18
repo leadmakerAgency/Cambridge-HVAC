@@ -38,7 +38,6 @@ export function localBusinessSchema() {
     name: site.businessName,
     legalName: site.legalName,
     url: site.url,
-    telephone: site.phone.href.replace("tel:", ""),
     address: {
       "@type": "PostalAddress",
       addressLocality: site.address.locality,

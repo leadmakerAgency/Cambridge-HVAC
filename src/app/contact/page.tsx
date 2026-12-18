@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/layout/Section";
 import { EnquiryForm } from "@/components/EnquiryForm";
-import { IconPhone, IconPin, IconClock } from "@/components/ui/icons";
+import { IconPin, IconClock } from "@/components/ui/icons";
 import { site } from "@/config/site";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = pageMetadata({
   title: "Contact Us",
   description:
-    "Get in touch with Cambridge HVAC for air conditioning and heating across Cambridge. Call or request a free quote online.",
+    "Get in touch with Cambridge HVAC for air conditioning and heating across Cambridge. Send us a message or request a free quote online.",
   path: "/contact",
 });
 
@@ -19,26 +19,13 @@ export default function Page() {
       <PageHero
         eyebrow="Contact"
         title="Get in touch"
-        intro="Call or send us a message and we will get back to you. For a survey, the quickest route is a quick call or the quote form."
+        intro="Send us a message and we will get back to you. For a survey, the quickest route is the quote form."
       />
 
       <Section tone="frost">
         <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
           {/* Details */}
           <div className="flex flex-col gap-6">
-            <div className="flex items-start gap-4 rounded-card border border-rule bg-white p-6">
-              <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-plum/10 text-plum">
-                <IconPhone className="h-5 w-5" />
-              </span>
-              <div>
-                <h2 className="font-display text-[1.05rem] font-semibold text-navy">Phone</h2>
-                <a href={site.phone.href} className="mt-1 inline-block text-lg font-semibold text-plum">
-                  {site.phone.display}
-                </a>
-                <p className="mt-1 text-[0.9rem] text-slate">The fastest way to reach us.</p>
-              </div>
-            </div>
-
             <div className="flex items-start gap-4 rounded-card border border-rule bg-white p-6">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-plum/10 text-plum">
                 <IconClock className="h-5 w-5" />

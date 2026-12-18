@@ -1,6 +1,5 @@
 import { Container } from "@/components/layout/Container";
 import { ButtonLink } from "@/components/ui/Button";
-import { IconPhone } from "@/components/ui/icons";
 import { site } from "@/config/site";
 
 export function ClosingCta() {
@@ -33,10 +32,6 @@ export function ClosingCta() {
             <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
               <ButtonLink href="/get-a-quote" variant="outlineLight" size="lg">
                 Get a quote
-              </ButtonLink>
-              <ButtonLink href={site.phone.href} variant="ghost" size="lg" className="text-white/75 hover:bg-white/5 hover:text-white">
-                <IconPhone className="h-4 w-4" />
-                {site.phone.display}
               </ButtonLink>
             </div>
           </div>

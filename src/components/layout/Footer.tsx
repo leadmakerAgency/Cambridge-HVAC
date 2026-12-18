@@ -2,7 +2,6 @@ import Link from "next/link";
 import { Logo } from "@/components/brand/Logo";
 import { footerNav } from "@/config/nav";
 import { site } from "@/config/site";
-import { PhoneIcon } from "./Header";
 
 /** PDR §6 section 11. */
 export function Footer() {
@@ -19,16 +18,6 @@ export function Footer() {
               {site.serviceArea.towns.length} surrounding towns within about{" "}
               {site.serviceArea.radiusMiles} miles.
             </p>
-
-            <div className="flex flex-col gap-2 text-[0.95rem]">
-              <a
-                href={site.phone.href}
-                className="inline-flex w-fit items-center gap-2 font-medium text-white transition-colors hover:text-plum-light"
-              >
-                <PhoneIcon className="h-4 w-4" />
-                {site.phone.display}
-              </a>
-            </div>
           </div>
 
           {footerNav.map((group) => (
